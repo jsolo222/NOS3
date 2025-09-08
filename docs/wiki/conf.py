@@ -41,3 +41,24 @@ drawio_headless = False
 html_use_index = False
 html_static_path = ['_static']
 html_css_files = ['custom.css']
+
+# -- Options for LaTeX / PDF output ------------------------------------------
+
+latex_elements = {
+    'preamble': r'''
+    \usepackage{titling}
+    % Make title bigger
+    \pretitle{\begin{center}\Huge\bfseries}
+    \posttitle{\par\end{center}\vskip 1em}
+    % Make author (NASA-JSTAR) bigger
+    \preauthor{\begin{center}\LARGE}
+    \postauthor{\par\end{center}\vskip 0.5em}
+    % Make date bigger
+    \predate{\begin{center}\Large\itshape}
+    \postdate{\par\end{center}\vskip 1em}
+    ''',
+}
+
+latex_documents = [
+    ('index', 'nos3.tex', 'NOS3', 'NASA-JSTAR', 'manual'),
+]
