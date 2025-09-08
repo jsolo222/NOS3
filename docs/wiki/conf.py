@@ -43,28 +43,34 @@ html_static_path = ['_static']
 html_css_files = ['custom.css']
 
 # -- Options for LaTeX / PDF output ------------------------------------------
+# Ensure the NOS3 logo is copied into the LaTeX build folder
+# Path is relative to conf.py (assuming conf.py is in docs/wiki/)
+latex_additional_files = ['_static/jstar_nos3.png']
 
 latex_elements = {
     'preamble': r'''
-    \usepackage{titling}
-    \usepackage{graphicx}
+\usepackage{titling}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
 
-    % Title formatting
-    \pretitle{%
-      \begin{center}
-      \includegraphics[width=0.5\textwidth]{_static/jstar_nos3.png}\\[2em]
-      \fontsize{40}{48}\selectfont\bfseries
-    }
-    \posttitle{\par\end{center}\vskip 2em}
+% Title formatting
+\pretitle{%
+  \begin{center}
+  % Use just the filename; Sphinx will copy it to LaTeX build dir
+  \includegraphics[width=0.6\textwidth]{jstar_nos3.png}\\[3em]
+  \fontsize{50}{60}\selectfont\bfseries
+}
+\posttitle{\par\end{center}\vskip 3em}
 
-    % Author
-    \preauthor{\begin{center}\fontsize{24}{28}\selectfont}
-    \postauthor{\par\end{center}\vskip 1em}
+% Author formatting
+\preauthor{\begin{center}\fontsize{28}{34}\selectfont}
+\postauthor{\par\end{center}\vskip 2em}
 
-    % Date
-    \predate{\begin{center}\fontsize{20}{24}\selectfont\itshape}
-    \postdate{\par\end{center}\vskip 2em}
-    ''',
+% Date formatting
+\predate{\begin{center}\fontsize{24}{28}\selectfont\itshape}
+\postdate{\par\end{center}\vskip 3em}
+''',
 }
 
 latex_documents = [
