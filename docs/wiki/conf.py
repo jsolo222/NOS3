@@ -6,7 +6,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'NOS3'
+project = 'NOS3 Documentation'
 copyright = '2025, NASA-JSTAR'
 author = 'NASA-JSTAR'
 
@@ -47,18 +47,21 @@ html_css_files = ['custom.css']
 latex_elements = {
     'preamble': r'''
     \usepackage{titling}
-    % Make title bigger
-    \pretitle{\begin{center}\Huge\bfseries}
-    \posttitle{\par\end{center}\vskip 1em}
+
+    % Make title (NOS3 Documentation) extra big and bold
+    \pretitle{\begin{center}\fontsize{40}{48}\selectfont\bfseries}
+    \posttitle{\par\end{center}\vskip 2em}
+
     % Make author (NASA-JSTAR) bigger
-    \preauthor{\begin{center}\LARGE}
-    \postauthor{\par\end{center}\vskip 0.5em}
+    \preauthor{\begin{center}\fontsize{24}{28}\selectfont}
+    \postauthor{\par\end{center}\vskip 1em}
+
     % Make date bigger
-    \predate{\begin{center}\Large\itshape}
-    \postdate{\par\end{center}\vskip 1em}
+    \predate{\begin{center}\fontsize{20}{24}\selectfont\itshape}
+    \postdate{\par\end{center}\vskip 2em}
     ''',
 }
 
 latex_documents = [
-    ('index', 'nos3.tex', 'NOS3', 'NASA-JSTAR', 'manual'),
+    ('index', 'nos3.tex', 'NOS3 Documentation', 'NASA-JSTAR', 'manual'),
 ]
