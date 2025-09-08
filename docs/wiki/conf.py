@@ -47,16 +47,21 @@ html_css_files = ['custom.css']
 latex_elements = {
     'preamble': r'''
     \usepackage{titling}
+    \usepackage{graphicx}
 
-    % Make title (NOS3 Documentation) extra big and bold
-    \pretitle{\begin{center}\fontsize{40}{48}\selectfont\bfseries}
+    % Title formatting
+    \pretitle{%
+      \begin{center}
+      \includegraphics[width=0.5\textwidth]{_static/jstar_nos3.png}\\[2em]
+      \fontsize{40}{48}\selectfont\bfseries
+    }
     \posttitle{\par\end{center}\vskip 2em}
 
-    % Make author (NASA-JSTAR) bigger
+    % Author
     \preauthor{\begin{center}\fontsize{24}{28}\selectfont}
     \postauthor{\par\end{center}\vskip 1em}
 
-    % Make date bigger
+    % Date
     \predate{\begin{center}\fontsize{20}{24}\selectfont\itshape}
     \postdate{\par\end{center}\vskip 2em}
     ''',
