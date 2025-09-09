@@ -1,6 +1,5 @@
 # Contact Information
 
-
 | Name | Email|
 | ---------------------- | ---------------------- |
 | Justin Morris| Justin.R.Morris@nasa.gov|
@@ -8,8 +7,6 @@
 | Donovan Ice| Donovan.R.Ice@nasa.gov|
 | Scott Zemerick| Scott.A.Zemerick@nasa.gov|
 
-
-## Issues and Feature Requests
 
 Please report issues and request features on the GitHub tracking system - [NOS3 Issues](https://www.github.com/nasa/nos3/issues).
 
