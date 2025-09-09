@@ -18,8 +18,6 @@ This documentation is designed to provide information for users and developers t
    NOS3_Simulators.md
    STF_ConOps.md
    STF_QuickLook.md
-   STF_Software_Development_Plan.md
-   STF_VV_Plan.md
    Scenario_Install.md
    Scenario_Demo.md
    Scenario_cFS.md
@@ -38,3 +36,4 @@ This documentation is designed to provide information for users and developers t
    Scenario_Creating_Unit_Tests.md
    Scenario_Flight_Build.md
    Scenario_Random_Errors.md
+   Contacts.md
