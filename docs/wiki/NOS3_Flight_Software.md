@@ -140,10 +140,6 @@ Once you have defined all your new packets and storage parameters, then as long 
 ### SC RTS Tables
 RTS Tables are utilized by the SC - or Stored Command - app to allow users to set up sequences of commands that can be triggered via a single set of commands from the ground. 
 
-TODO
-...
-Details on RTS Tables
-
 ## F' 
 
 (Courtesy of <https://nasa.github.io/fprime/>)

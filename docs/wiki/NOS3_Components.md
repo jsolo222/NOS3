@@ -99,12 +99,6 @@ Note that it is assumed telemetry messages are also within range, but just follo
   * These components provide a standardized starting point for building simulations and training materials. By including generic components, NOS3 can showcase standard commands, telemetry, and interfaces to potential users who are not familiar with the underlying software modules. 
   * The generic components in NOS3 ensures that the framework remains adaptable, flexible, and relevant to a wide range of small satellite missions. It empowers developers and mission teams to leverage existing components as building blocks and focus their efforts on specific mission requirements and optimizations, rather than starting from scratch.   
 
-
-## Integrated Algorithms
-
-TODO
-...
-
 ### Attitude Determination and Control System (ADCS)
 * Protocol(s): N/A
 * MSGID range: 0x1940 - 0x194F
